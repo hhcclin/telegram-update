@@ -1,4 +1,4 @@
 {
-    "version": "1.4",
+    "version": "1.5",
     "changelog": "- Hien thi chi tiet tung ma loi (Proxy, Spam, Dong bang, Chet phien)\n- Chong ket vong lap WinError 32 khi di chuyen session\n- Ho tro day du Key ban quyen 3/6/12 thang va Vinh vien"
 }
