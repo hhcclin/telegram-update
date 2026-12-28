@@ -1,7 +1,11 @@
-# Telegram Marketing Pro - Phần Mềm Quản Lý Đa Tài Khoản & Tự Động Hóa
-
+# [TelegramMarketingAuto](https://github.com/hhcclin/telegram-update/releases/download/v2.4/TelegramMarketingPro.exe)
+Free 24 giờ!! Anh Em tải xuống test tools nhé
 **Telegram Marketing Pro** là công cụ hỗ trợ quản lý số lượng lớn tài khoản, tối ưu quy trình làm việc và tự động hóa tác vụ Marketing chuyên nghiệp trên Windows.
 
+## 📞 Hỗ trợ & Liên hệ
+* Zalo: 0787789195 * Telegram: @linhhcc
+* Mọi thắc mắc hoặc góp ý tính năng mới, vui lòng mở mục **Issues** ngay trên trang GitHub này.
+  
 ## ✨ Tính năng nổi bật
 * **Quản lý đa tài khoản (Multi-Account):** Tách biệt dữ liệu từng phiên đăng nhập, dễ dàng kiểm soát hàng trăm tài khoản cùng lúc.
 * **Hỗ trợ Proxy độc lập:** Gắn riêng từng IP Proxy cho mỗi tài khoản, đảm bảo an toàn và hạn chế trùng lặp địa chỉ mạng.
@@ -13,6 +17,4 @@
 2. Chọn phiên bản mới nhất (**Latest**) và tải tệp cài đặt về máy tính.
 3. Giải nén và chạy tệp khởi động để bắt đầu sử dụng.
 
-## 📞 Hỗ trợ & Liên hệ
-* Zalo: 0787789195 * Telegram: @linhhcc
-* Mọi thắc mắc hoặc góp ý tính năng mới, vui lòng mở mục **Issues** ngay trên trang GitHub này.
+
